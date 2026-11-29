@@ -1,4 +1,4 @@
-Welcome to Nexora
+# Welcome to Nexora
 
 Innovating Today. Building Tomorrow.
 
