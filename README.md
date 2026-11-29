@@ -96,7 +96,7 @@ We believe every challenge is an opportunity to learn, innovate, and grow. Our j
 | **Team Lead**   | [@jibrankhanse](https://github.com/jibrankhanse) |
 | **Member** | [@arshia-inam](https://github.com/arshia-inam) |
 | **Member** | [@salmantariq05](https://github.com/salmantariq05) |
-| **Member** | @username |
+| **Member** | [@manahilumarawan](https://github.com/manahilumarawan) |
 | **Member** | @username |
 
 *Five minds. One vision. Endless possibilities.*
