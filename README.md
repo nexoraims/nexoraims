@@ -8,25 +8,30 @@ We explore, experiment, and build solutions using modern technologies.
 
 💡 What We Do
 
-- 🧠 Artificial Intelligence & Machine Learning
-- 💻 Web & Software Development
-- ⚡ Innovative Product Development
-- 🌐 Open Source Contributions
-- 🏆 Hackathons & Technical Challenges
+-  Artificial Intelligence & Machine Learning
+-  Web & Software Development
+-  Innovative Product Development
+-  Open Source Contributions
+-  Hackathons & Technical Challenges
 
 🏆 Our Journey
 
 - Participated in 2 hackathons
-- 🥇 1 Hackathon Victory
-- 🚀 Continuously building and exploring new ideas
+-  1 Hackathon Victory
+-  Continuously building and exploring new ideas
 
 👥 Meet Nexora
 
 Team Lead: @jibrankhanse
+<br>
 Team member:
+<br>
 Team member:
+<br>
 Team member:
+<br>
 Team member:
+<br>
 
 
 🔗 Connect With Us
