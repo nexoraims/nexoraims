@@ -94,8 +94,8 @@ We believe every challenge is an opportunity to learn, innovate, and grow. Our j
 | Role | GitHub |
 |:---:|:---:|
 | **Team Lead**   | [@jibrankhanse](https://github.com/jibrankhanse) |
-| **Member** | @username |
-| **Member** | @username |
+| **Member** | [@arshia-inam](https://github.com/arshia-inam) |
+| **Member** | [@salmantariq05](https://github.com/salmantariq05) |
 | **Member** | @username |
 | **Member** | @username |
 
@@ -105,7 +105,8 @@ We believe every challenge is an opportunity to learn, innovate, and grow. Our j
 
 ---
 
-## 🔗 Connect With Nexora
+
+##  Connect With Nexora
 
 <div align="center">
 
