@@ -1,6 +1,6 @@
 <div align="center">
 
-  NEXORA
+ # NEXORA
 
 ### Innovating Today. Building Tomorrow.
 
